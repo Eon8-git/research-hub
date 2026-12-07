@@ -1,0 +1,26 @@
+# EON8 Open-Data Research Hub
+
+> Six primary-sourced, CC BY 4.0 open datasets maintained by EON8 Research Team (Research and Development, https://www.eon8.com/) covering AI advertising compliance, AI search visibility, crypto advertising platform policies, crypto statutory regulations, AI marketing tools, and digital marketing benchmarks.
+
+## Hub Files
+
+- [README.md](./README.md): Portfolio catalog, quickstart, and publishing overview.
+- [ARCHITECTURE.md](./ARCHITECTURE.md): System design, 15-table data model, validation contract, and multi-platform release flow.
+- [CONTRIBUTING.md](./CONTRIBUTING.md): Primary-source citation standards, verification rules, and pull request workflow.
+- [validate_all.py](./validate_all.py): Batch Python validator executing `scripts/validate.py` across all 6 projects.
+
+## Datasets (v1.0, 2026-Q4, 508 Total Records, 8,969 Cells)
+
+- [chatgpt_ads_rules_by_country/README.md](./chatgpt_ads_rules_by_country/README.md): 110 countries (`data.csv`) + 41 OpenAI & statutory rules (`rules.csv`); 151 records, 3,350 cells, 135/151 verified.
+- [Ai_search_visibility_and_brand_citation_database/README.md](./Ai_search_visibility_and_brand_citation_database/README.md): 15 AI engines (`engines.csv`), 28 AI crawler tokens (`crawlers.csv`), 18 empirical studies (`studies.csv`), 32 AEO/GEO signals (`signals.csv`); 93 records, 1,549 cells, 69/93 verified.
+- [crypto_advertising_platform_policies_database/README.md](./crypto_advertising_platform_policies_database/README.md): 12 digital ad platforms (`platforms.csv`), 36 platform x country license gates (`country_gates.csv`), 12 crypto product categories (`categories.csv`); 60 records, 828 cells, 49/60 verified.
+- [global_ai_marketing_tools_database/README.md](./global_ai_marketing_tools_database/README.md): 80 verified AI marketing tools (`tools.csv`) + 10 category summaries (`categories.csv`); 90 records, 1,360 cells, 90/90 verified.
+- [global_digital_marketing_benchmarks_and_compliance_database/README.md](./global_digital_marketing_benchmarks_and_compliance_database/README.md): 20 published empirical marketing benchmarks (`benchmarks.csv`) + 24 vertical ad compliance rules (`industry_ad_rules.csv`); 44 records, 552 cells, 29/44 verified.
+- [global_crypto_advertising_regulations_by_country/README.md](./global_crypto_advertising_regulations_by_country/README.md): 50 global jurisdictions (`country_regulations.csv`) + 20 crypto KOL, airdrop, referral, and cooling-off rules (`influencer_and_incentive_rules.csv`); 70 records, 1,330 cells, 41/70 verified.
+
+## Key Conventions
+
+- Author and affiliation: `EON8 Research Team` (`Research and Development, EON8`).
+- License: Creative Commons Attribution 4.0 International (`CC-BY-4.0`), stored in full legalcode inside every project's `LICENSE` file.
+- Verification discipline: `verified` indicates direct inspection of the linked primary official URL; `unverified` indicates retained global coverage backed by an official regulator or publisher portal where full local-language decrees or secondary metrics were not audited clause-by-clause.
+- Reproducibility: Every project builds its CSVs via `scripts/build_datasets.py`, generates WordPress blog outputs via `blog/generate_blog.py`, validates integrity via `scripts/validate.py`, and propagates Zenodo Concept DOIs via `scripts/set_release_info.py`.
