@@ -1,0 +1,18 @@
+[submodule "chatgpt_ads_rules_by_country"]
+	path = chatgpt_ads_rules_by_country
+	url = https://github.com/Eon8-git/chatgpt-ads-rules-by-country.git
+[submodule "Ai_search_visibility_and_brand_citation_database"]
+	path = Ai_search_visibility_and_brand_citation_database
+	url = https://github.com/Eon8-git/ai-search-visibility-and-brand-citation-database.git
+[submodule "crypto_advertising_platform_policies_database"]
+	path = crypto_advertising_platform_policies_database
+	url = https://github.com/Eon8-git/crypto-advertising-platform-policies-database.git
+[submodule "global_ai_marketing_tools_database"]
+	path = global_ai_marketing_tools_database
+	url = https://github.com/Eon8-git/global-ai-marketing-tools-database.git
+[submodule "global_crypto_advertising_regulations_by_country"]
+	path = global_crypto_advertising_regulations_by_country
+	url = https://github.com/Eon8-git/global-crypto-advertising-regulations-by-country.git
+[submodule "global_digital_marketing_benchmarks_and_compliance_database"]
+	path = global_digital_marketing_benchmarks_and_compliance_database
+	url = https://github.com/Eon8-git/global-digital-marketing-benchmarks-and-compliance-database.git
